@@ -3,4 +3,4 @@
 1. xxx
 2. xxxx
 
-`ìnstalar comando``
+``ìnstalar comando``
